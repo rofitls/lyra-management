@@ -1,0 +1,25 @@
+meta {
+  name: create
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{base_url}}/v1/api/admin/products
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "name":"3 Star"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

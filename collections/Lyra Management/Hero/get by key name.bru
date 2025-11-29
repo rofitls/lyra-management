@@ -1,0 +1,19 @@
+meta {
+  name: get by key name
+  type: http
+  seq: 3
+}
+
+get {
+  url: {{hin_staging_url}}/hin/v1/api/admin/heroes/by-key/ppid-procedure
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+settings {
+  encodeUrl: true
+}

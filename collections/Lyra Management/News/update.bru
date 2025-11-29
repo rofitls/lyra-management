@@ -1,0 +1,32 @@
+meta {
+  name: update
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{base_url}}/v1/api/admin/news
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "id": 1,
+    "title_id": "LOMBA MEWARNAI IMOBY JAKARTA",
+    "title_en": "LOMBA MEWARNAI IMOBY JAKARTA",
+    "description_id": "ðŸŽ¨ Hi Mom & Dad! Yuk ajak Si Kecil Ikutan Lomba Mewarnai IMOBY Jakarta ðŸ¥³ bersama @bantexindonesia @lyragiotto.id bertemakan Mom & Baby. Kenapa sih harus ikutan? âœ… Melatih motorik halus dan kreativitas anak âœ… Bawa pulang hadiah jutaan rupiah dan bawa pulang piala, sertifikat, dan paket produk menarik! âœ¨ âœ… GRATIS tiket masuk pendamping, crayon Giotto, dan display book Bantex! âœ… Pendaftaran hanya Rp 35.000 dapatkan benefit senilai Rp 75.000 â€¼ï¸ Jangan sampai ketinggalan yaaa! ðŸ“† : Sabtu, 1 Juni 2024 Registrasi ulang : 09.00 WIB Lomba mewarnai : 10.00 - 12.00 WIB Pengumuman pemenang : 13.00 WIB ðŸ“ : Balai Kartini Jakarta Daftarkan si kecil melalui scan QR Code di atas, atau klik link di bawah ini : https://bit.ly/imobylombamewarnai Informasi lebih lanjut hubungi : Nanda / 0821-2595-8872 Fery / 0813-8456-8847",
+    "description_en": "ðŸŽ¨ Hi Mom & Dad! Yuk ajak Si Kecil Ikutan Lomba Mewarnai IMOBY Jakarta ðŸ¥³ bersama @bantexindonesia @lyragiotto.id bertemakan Mom & Baby. Kenapa sih harus ikutan? âœ… Melatih motorik halus dan kreativitas anak âœ… Bawa pulang hadiah jutaan rupiah dan bawa pulang piala, sertifikat, dan paket produk menarik! âœ¨ âœ… GRATIS tiket masuk pendamping, crayon Giotto, dan display book Bantex! âœ… Pendaftaran hanya Rp 35.000 dapatkan benefit senilai Rp 75.000 â€¼ï¸ Jangan sampai ketinggalan yaaa! ðŸ“† : Sabtu, 1 Juni 2024 Registrasi ulang : 09.00 WIB Lomba mewarnai : 10.00 - 12.00 WIB Pengumuman pemenang : 13.00 WIB ðŸ“ : Balai Kartini Jakarta Daftarkan si kecil melalui scan QR Code di atas, atau klik link di bawah ini : https://bit.ly/imobylombamewarnai Informasi lebih lanjut hubungi : Nanda / 0821-2595-8872 Fery / 0813-8456-8847",
+    "short_description_id": null,
+    "short_description_en": null,
+    "hashtag": null
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,27 @@
+meta {
+  name: create
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{base_url}}/v1/api/admin/brands
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "name":"Princeton",
+    "description_id":"Choosing a paintbrush is one of the most important decisions an artist can make. Whether you love using acrylic, watercolor, gouache, or oil paint you can be sure Princeton Brushes will help you create beautiful works of art! Princeton Artist Brush Company is one of the largest brush suppliers in North America. Over 30 years ago.",
+    "description_en":"Choosing a paintbrush is one of the most important decisions an artist can make. Whether you love using acrylic, watercolor, gouache, or oil paint you can be sure Princeton Brushes will help you create beautiful works of art! Princeton Artist Brush Company is one of the largest brush suppliers in North America. Over 30 years ago."
+  }
+}
+
+settings {
+  encodeUrl: true
+}

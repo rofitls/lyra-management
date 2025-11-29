@@ -1,0 +1,34 @@
+meta {
+  name: get by galleryable type
+  type: http
+  seq: 5
+}
+
+get {
+  url: {{hin_base_url}}/hin/v1/api/admin/galleries/type/:type
+  body: none
+  auth: bearer
+}
+
+params:path {
+  type: partnership_home
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:multipart-form {
+  files: @file(C:\Users\USER\Downloads\Prosedur Penetration Testing Website Kawasan Ekonomi Khusus (KEK).pdf)
+  data: '''
+    {
+      "documentable_id":15,
+      "documentable_type":"public_information",
+      "order": 1
+    }
+  '''
+}
+
+settings {
+  encodeUrl: true
+}

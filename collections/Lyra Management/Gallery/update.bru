@@ -1,0 +1,32 @@
+meta {
+  name: update
+  type: http
+  seq: 1
+}
+
+put {
+  url: {{hin_base_url}}/hin/v1/api/admin/galleries/update/6
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:multipart-form {
+  files: @file()
+  data: '''
+    {
+      "galleryable_id": 1,
+      "galleryable_type": "news",
+      "title": "fufu",
+      "description": "asdxxxx",
+      "is_thumbnail": true
+    }
+  '''
+}
+
+settings {
+  encodeUrl: true
+}

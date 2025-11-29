@@ -1,0 +1,36 @@
+meta {
+  name: update
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{base_url}}/v1/api/admin/footers
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "id": 1,
+    "credits": "https://www.fila.it/int/en/credits/",
+    "privacy_policy": "https://www.fila.it/int/en/privacy/",
+    "contact": "http://google.com/maps/place/PT.+Lyra+Akrelux/@-6.154085,106.8970383,15z/data=!4m6!3m5!1s0x2e69f53881753b07:0x13677235643a40e1!8m2!3d-6.154085!4d106.8970383!16s%2Fg%2F1hm2xn531?entry=tts",
+    "email": "Info@lyra.co.id",
+    "sosmed1": "Instagram @lyragiotto.id",
+    "sosmed2": "Instagram @akrelux",
+    "sosmed3": null,
+    "sosmed4": null,
+    "sosmed5": null,
+    "group": null,
+    "governance": "https://investors.filagroup.it/en/governance-homepage/"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

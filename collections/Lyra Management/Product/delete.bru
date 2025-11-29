@@ -1,0 +1,29 @@
+meta {
+  name: delete
+  type: http
+  seq: 6
+}
+
+delete {
+  url: {{base_url}}/v1/api/admin/products/2
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "title_id":"title id",
+    "title_en":"title en",
+    "description_id":"desc id",
+    "description_en":"desc en",
+    "category":"periodic information"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

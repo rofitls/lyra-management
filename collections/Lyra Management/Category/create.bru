@@ -1,0 +1,26 @@
+meta {
+  name: create
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{base_url}}/v1/api/admin/categories
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "name_id":"Others",
+    "name_en":"Others"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

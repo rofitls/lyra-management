@@ -1,0 +1,31 @@
+meta {
+  name: create
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{base_url}}/v1/api/admin/news
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "title_id": "MOM & KIDS COMPETITION",
+    "title_en": "MOM & KIDS COMPETITION",
+    "description_id": "",
+    "description_en": "",
+    "short_description_id": null,
+    "short_description_en": null,
+    "hashtag": null
+  }
+}
+
+settings {
+  encodeUrl: true
+}

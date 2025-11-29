@@ -1,0 +1,29 @@
+meta {
+  name: active inactive
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{base_url}}/v1/api/admin/brands/2/status/active
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "title_id":"title id",
+    "title_en":"title en",
+    "description_id":"desc id",
+    "description_en":"desc en",
+    "category":"periodic information"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

@@ -1,0 +1,37 @@
+meta {
+  name: upload
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{hin_base_url}}/hin/v1/api/admin/galleries
+  body: multipartForm
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:multipart-form {
+  files: @file(C:\Users\USER\Pictures\Screenshots\Screenshot 2025-09-15 133132.png)
+  data: '''
+    {
+      "galleryable_id":1,
+      "galleryable_type":"governance",
+      "title": null,
+      "description": null,
+      "is_used": true,
+      "cta_text": null,
+      "cta_url": null,
+      "order": 1,
+      "is_thumbnail": true,
+      "is_logo": false
+    }
+  '''
+}
+
+settings {
+  encodeUrl: true
+}

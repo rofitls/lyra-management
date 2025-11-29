@@ -1,0 +1,30 @@
+meta {
+  name: update
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{hin_staging_url}}/hin/v1/api/admin/heroes
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+body:json {
+  {
+    "id": 25,
+    "title": "Information and Documentation Management Officer (PPID)",
+    "subtitle": "",
+    "description": "Dedicated to providing clear, accessible, and trustworthy information to foster understanding and connection.",
+    "key_name": "ppid-procedure",
+    "is_multiple": true
+  }
+}
+
+settings {
+  encodeUrl: true
+}

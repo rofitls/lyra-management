@@ -1,0 +1,19 @@
+meta {
+  name: get
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{base_url}}/v1/api/admin/footers
+  body: none
+  auth: bearer
+}
+
+auth:bearer {
+  token: {{token}}
+}
+
+settings {
+  encodeUrl: true
+}
